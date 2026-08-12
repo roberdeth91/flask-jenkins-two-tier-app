@@ -1,0 +1,11 @@
+services:
+  flask-app:
+    build: .
+    ports:
+      - "5000:5000"
+    environment:
+      DB_HOST: "10.0.2.113"
+      DB_USER: "flaskuser"
+      DB_PASSWORD: "TuPasswordSegura123!"
+      DB_NAME: "flaskapp"
+    restart: unless-stopped
