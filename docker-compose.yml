@@ -4,8 +4,8 @@ services:
     ports:
       - "5000:5000"
     environment:
-      DB_HOST: "10.0.2.74"
-      DB_USER: "flaskuser"
-      DB_PASSWORD: "TuPasswordSegura123!"
-      DB_NAME: "flaskapp"
+      DB_HOST: "${DB_HOST}"
+      DB_USER: "${DB_USER}"
+      DB_PASSWORD: "${DB_PASSWORD}"
+      DB_NAME: "${DB_NAME}"
     restart: unless-stopped
